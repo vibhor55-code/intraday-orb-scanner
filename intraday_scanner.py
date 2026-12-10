@@ -6,8 +6,8 @@ import yfinance as yf
 import pandas as pd
 
 IST = pytz.timezone("Asia/Kolkata")
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
+TELEGRAM_BOT_TOKEN = os.getenv("9206595079:AAHqcmM2rQbpRE-b-D6FZSHOhBmV_iQc0rU")
+TELEGRAM_CHAT_ID = os.getenv("1109049909")
 
 # Apni NSE watchlist yahan update kar sakte ho
 WATCHLIST = [
